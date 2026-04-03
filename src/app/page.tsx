@@ -1,0 +1,26 @@
+import Footer from "../app/components/footer"
+import Link from "next/link"
+
+export default function Home() {
+  return (
+
+    <div className="flex items-center justify-center min-h-screen bg-gradient-to-br from-blue-50 to-blue-100">
+
+      <div className="text-black text-center text-3xl bg-white px-6 py-10 rounded-lg shadow-lg w-full max-w-md">
+        Bem vindo ao Frotronic
+        <div className=" p-4 rounded-full">
+          <Link href="/login" className="text-black text-xl">
+            Entrar
+          </Link>
+        </div>
+        <div className=" p-4 rounded-full">
+          <Link href="/formulario" className="text-black text-xl">
+            Agendar Viagem
+          </Link>
+        </div>
+      </div>
+
+      <Footer />
+    </div>
+  );
+}
